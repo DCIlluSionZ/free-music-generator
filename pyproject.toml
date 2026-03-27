@@ -1,0 +1,9 @@
+[project]
+name = "skills"
+version = "0.1.0"
+description = "Tunee AI free-music-generator skill (text-to-music) and scripts for agent runtimes"
+requires-python = ">=3.12"
+dependencies = [
+    "pyyaml>=6.0",
+    "requests>=2.32.5",
+]
