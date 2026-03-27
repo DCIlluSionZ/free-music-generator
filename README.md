@@ -18,16 +18,16 @@ Packages [Tunee AI](https://www.tunee.ai) text-to-music capability as an Agent S
 
 ```bash
 # Project-level (default)
-npx skills add tuneeai/skills
+npx skills add https://github.com/tuneeai/skills
 
 # Global
-npx skills add tuneeai/skills -g
+npx skills add https://github.com/tuneeai/skills -g
 
 # Cursor only
-npx skills add tuneeai/skills -a cursor
+npx skills add https://github.com/tuneeai/skills -a cursor
 
 # Specify skill name (multi-skill repos)
-npx skills add tuneeai/skills --skill free-music-generator
+npx skills add https://github.com/tuneeai/skills --skill free-music-generator
 ```
 
 If you use a fork, replace `tuneeai` with your GitHub username or org.
